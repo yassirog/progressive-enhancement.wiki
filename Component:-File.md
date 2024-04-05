@@ -10,3 +10,12 @@ Ik heb hier een form gemaakt, omdat we een bestand uploaden en hier inzit een <i
       <button type="submit" class="fdnd-button">Uploaden</button>
     </form>
 ```
+
+## CSS
+CSS was hier niet echt belangrijk enige wat ik hier eigenlijk belangrijk vond was de "display none" bij de input.
+
+```CSS
+  input[type="file"] {
+        display: none;
+      }
+```
