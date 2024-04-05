@@ -19,3 +19,23 @@ CSS was hier niet echt belangrijk enige wat ik hier eigenlijk belangrijk vond wa
         display: none;
       }
 ```
+
+## JS
+Het belangrijkste hier was de JS, dit maakte het functionerend. Wat de JS hier deed is de file de achtergrond maken van de label.
+
+```JS
+      let fileImage = document.querySelector("#file");
+      let outputImage = document.querySelector("#output");
+
+      fileImage.addEventListener("change", function () {
+        let file = this.files[0];
+        if (file) {
+          var reader = new FileReader();
+          reader.onload = function (event) {
+            outputImage.style.backgroundImage =
+              "url('" + event.target.result + "')";
+          };
+          reader.readAsDataURL(file);
+        }
+      });
+```
