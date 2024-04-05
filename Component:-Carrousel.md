@@ -12,3 +12,20 @@ Hierdoor kan je scrollen door de divs die naast elkaar zitten, omdat er weer een
         </div>
 ```
 
+## CSS
+Ik zei het hierboven al, dat ik een overflow-x heb gemaakt met "scroll", waardoor je door de verschillende divs kon scrollen. Daarnaast display flex en flexdirection row.
+
+```CSS
+      .slider {
+        width: 100%;
+        overflow-x: scroll;
+        overflow-y: hidden;
+        white-space: nowrap;
+        scroll-snap-type: x mandatory;
+      }
+      .slides {
+        display: flex;
+        flex-direction: row;
+        scroll-snap-type: x mandatory;
+      }
+```
