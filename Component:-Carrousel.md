@@ -23,6 +23,7 @@ Ik zei het hierboven al, dat ik een overflow-x heb gemaakt met "scroll", waardoo
         white-space: nowrap;
         scroll-snap-type: x mandatory;
       }
+
       .slides {
         display: flex;
         flex-direction: row;
